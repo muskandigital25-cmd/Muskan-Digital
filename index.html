@@ -122,66 +122,25 @@
         nav a.on{color:#1D4ED8;box-shadow:0 2px 0 var(--gamosa)}
         @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
 
-        /* ===== White theme ===== */
-        :root{--ink:#0B1F4B;--muted:#475569;--line:#E2E8F0;--soft:#F8FAFC;--blue:#1D4ED8;color-scheme:light}
-        body{background:#fff!important;color:#334155;line-height:1.65}
-        header{background:rgba(255,255,255,.97)!important;border-color:var(--line)!important;box-shadow:0 2px 14px #0b1f4b0f}
-        section{background:#fff!important}
-        #documents,#about,#privacy{background:var(--soft)!important}
-        section h2{font-size:clamp(1.6rem,4vw,2.25rem);line-height:1.25}
-        .service-card,#documentsGrid>div{background:#fff!important;border:1px solid var(--line)!important;border-radius:18px;box-shadow:0 6px 20px #0b1f4b0d}
-        #documentsGrid>div{border-top:4px solid var(--blue)!important}
-        .service-card:hover{border-color:var(--blue)!important;box-shadow:0 12px 28px #1d4ed824}
-        section :is(input,select,textarea){background:#fff;color:var(--ink);border:1px solid #CBD5E1;border-radius:12px}
-        section :is(input,select,textarea):focus{border-color:var(--blue);box-shadow:0 0 0 3px #1d4ed826;outline:none}
-        /* Hero */
-        .hero2{background:linear-gradient(180deg,#EEF4FF,#fff)!important}
-        .hero2 :is(h1,h2,h3){color:var(--ink)!important}
-        .hero2 p{color:var(--muted)!important}
-        .hero2 img{background:#0d1528;border-radius:24px;padding:8px;box-shadow:0 20px 45px #0b1f4b33}
-        .badge{display:inline-block;border:1px solid #A7F3D0;border-radius:99px;padding:.4rem 1rem;font-size:.85rem;background:#ECFDF5}
-        .hero2 p.badge{color:#065F46!important}
-        .pill{display:inline-block;border:1px solid #CBD5E1;border-radius:99px;padding:.75rem 1.4rem;font-weight:700;color:var(--ink);background:#fff}
-        .pill.orange{background:#C2410C;border-color:#C2410C;color:#fff}
+        /* ===== Dark command-center theme ===== */
+        body,header,section,#home~section{background:#0d1528!important;color:#cbd5e1}
+        header{background:#172136!important;border-color:#2b3852!important}
+        header :is(a,span,div,p,button){color:#e2e8f0}
+        header nav a.on{color:#2dd4bf;box-shadow:0 2px 0 #2dd4bf}
+        #mobileMenu{background:#172136!important}
+        section :is(h2,h3,h4,.text-navy,.text-slate-900,.text-slate-800){color:#fff!important}
+        section :is(.text-slate-700,.text-slate-600,.text-slate-500){color:#b6c2d6!important}
+        section :is(.bg-white,.bg-slate-50,.bg-slate-100,.bg-blue-50,.bg-amber-50,.bg-emerald-50,.service-card,#documentsGrid>div){background:#1a2438!important;border-color:#2f3d59!important}
+        section input,section select,section textarea{background:#111a2d!important;color:#fff!important;border:1px solid #3a4a69!important}
+        .hero2{background:radial-gradient(circle at 85% 15%,#3a2a2a 0,transparent 35%),#0d1528!important}
+        .badge{display:inline-block;border:1px solid #14b8a6;border-radius:99px;padding:.4rem 1rem;font-size:.85rem;color:#ccfbf1;background:#0f2e33}
+        .pill{display:inline-block;border:1px solid #475569;border-radius:99px;padding:.75rem 1.4rem;font-weight:700;color:#fff;background:#1a2438}
+        .orange{background:linear-gradient(90deg,#f97316,#fb923c);border-color:#fdba74;box-shadow:0 0 18px #f9731666}
         .field{border-radius:12px;padding:.65rem 1rem}
-        .tile{display:flex;align-items:center;gap:14px;text-align:left;color:var(--ink);font-weight:700;padding:20px;border-radius:16px;background:#fff;border:1px solid var(--line);box-shadow:0 6px 18px #0b1f4b0d}
-        .tile:hover{border-color:var(--blue)}
-        .tile svg{width:44px;height:44px;flex:none;color:var(--blue)}
-        .tracker{border:2px solid var(--blue);border-radius:16px;padding:16px;background:#EFF6FF}
-        /* Banking section in light style */
-        #banking :is(h2,h3,h4){color:var(--ink)!important}
-        #banking :is(p,li,span,div){color:var(--muted)}
-        #banking [class*="bg-white/"]{background:var(--soft)!important;border-color:var(--line)!important}
-        #banking a{color:#fff;background-color:#047857}
-        #banking a.bg-navy{background-color:#0B1F4B}
-        #banking a span{color:#fff}
-    
-        /* ===== Colourful compact ===== */
-        .tile{border:0!important;color:#fff!important;flex-direction:column;justify-content:center;text-align:center;gap:8px;padding:16px 10px;font-size:.9rem;line-height:1.3}
-        .tile svg{color:#fff!important;width:36px;height:36px}
-        .tile:nth-child(1){background:#6D28D9}.tile:nth-child(2){background:#BE123C}.tile:nth-child(3){background:#C2410C}
-        .tile:nth-child(4){background:#047857}.tile:nth-child(5){background:#1D4ED8}.tile:nth-child(6){background:#0E7490}
-        .service-card:nth-child(4n+1){background:#F5F3FF!important;border-top:6px solid #6D28D9!important}
-        .service-card:nth-child(4n+2){background:#FFF1F2!important;border-top:6px solid #BE123C!important}
-        .service-card:nth-child(4n+3){background:#ECFDF5!important;border-top:6px solid #047857!important}
-        .service-card:nth-child(4n){background:#EFF6FF!important;border-top:6px solid #1D4ED8!important}
-        .pill,.filter-btn,#contact button,.fold-btn{border-radius:12px!important}
-        .pill.orange,.filter-btn.active,#contact button[type=submit]{background:#1D4ED8!important;border-color:#1D4ED8!important;color:#fff!important}
-        section{padding-top:2rem!important;padding-bottom:2rem!important}
-        #home{padding:0!important}
-        #home~section:not([id]){display:none}
-        .fold-btn{display:block;width:calc(100% - 2rem);max-width:48rem;margin:.6rem auto;padding:1rem;font-weight:700;background:#FEF3C7;color:#78350F;border:1px solid #FCD34D}
-        @media(max-width:640px){
-          .hero2>div{padding-top:1.25rem!important;padding-bottom:1.25rem!important}
-          .hero2 img{max-width:280px}
-          .hero2 .grid>.grid{grid-template-columns:1fr 1fr}
-          #servicesGrid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}
-          #servicesGrid>.service-card{flex:0 0 82%;scroll-snap-align:start}
-        }
-    
-        .fab{position:fixed;right:10px;top:55%;z-index:40;display:flex;flex-direction:column;gap:10px}
-        .fab a{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;font-size:22px;box-shadow:0 4px 14px #0004}
-        body{padding-bottom:0!important}
+        .tile{display:flex;align-items:center;gap:14px;text-align:left;color:#fff;font-weight:700;padding:20px;border-radius:14px;background:#1a2438;border:1px solid #334155}
+        .tile:hover{border-color:#2dd4bf}
+        .tile svg{width:44px;height:44px;flex:none;color:#5eead4}
+        .tracker{border:2px solid #2dd4bf;border-radius:14px;padding:16px;background:#1a2438;box-shadow:0 0 18px #8b5cf655}
     </style>
 </head>
 <body class="bg-slate-50 text-slate-800 font-sans antialiased">
@@ -631,9 +590,9 @@
         </div>
     </footer>
 
-    <div class="fab">
-        <a href="tel:+919508788882" aria-label="Call Now" style="background:#1D4ED8">📞</a>
-        <a href="https://wa.me/919508788882" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" style="background:#047857">💬</a>
+    <div class="sm:hidden fixed bottom-0 inset-x-0 z-40 grid grid-cols-2 gap-3 bg-white border-t border-slate-200 p-3" style="padding-bottom:calc(.75rem + env(safe-area-inset-bottom))">
+        <a href="tel:+919508788882" class="bg-navy text-white text-center font-bold py-3 rounded-xl" data-i18n="btn_call_now">Call Now</a>
+        <a href="https://wa.me/919508788882" target="_blank" rel="noopener noreferrer" class="bg-emeraldAccent text-white text-center font-bold py-3 rounded-xl">WhatsApp</a>
     </div>
 
     <!-- Toast Notification (No alert() used) -->
@@ -1078,20 +1037,6 @@
         // Initial Render
         renderServices('all');
         renderDocuments();
-    </script>
-<script>
-        // Long sections open only when asked
-        [['documents','📄 Documents checklist / নথি'],['about','ℹ️ About us / আমাৰ বিষয়ে'],['privacy','🔒 Privacy policy / গোপনীয়তা']].forEach(([id,label]) => {
-            const sec = document.getElementById(id), b = document.createElement('button');
-            b.className = 'fold-btn'; b.textContent = label; b.setAttribute('aria-expanded', 'false');
-            sec.before(b); sec.hidden = true;
-            const set = open => { sec.hidden = !open; b.setAttribute('aria-expanded', open); };
-            b.onclick = () => set(sec.hidden);
-            document.addEventListener('click', e => {
-                if (e.target.closest('a[href="#' + id + '"]')) set(true);
-            }, true);
-            if (location.hash === '#' + id) set(true);
-        });
     </script>
 </body>
 </html>
